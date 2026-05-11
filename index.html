@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>alvær — Nordisk design og velvære</title>
+    <meta
+      name="description"
+      content="alvær skaber moderne nordisk velværeprodukter med fokus på ro, natur og kvalitet."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="#">alvær</a>
+        <nav>
+          <ul class="nav">
+            <li><a href="#produkter">Produkter</a></li>
+            <li><a href="#om">Om os</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div>
+            <p class="eyebrow">Nyt nordisk brand</p>
+            <h1>Velvære skabt med ro, natur og ærlig kvalitet.</h1>
+            <p class="lead">
+              Hos alvær designer vi produkter til hverdage med mere balance — fra dufte og
+              hudpleje til ritualer for ro.
+            </p>
+            <a href="#produkter" class="btn">Udforsk kollektionen</a>
+          </div>
+          <div class="hero__card">
+            <h2>Sommerkollektion 2026</h2>
+            <p>Begrænset serie inspireret af havluft, urter og lyse nætter.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="produkter" class="section">
+        <div class="container">
+          <h2>Udvalgte produkter</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Ro Mist</h3>
+              <p>Beroligende rumspray med lavendel, fyr og enebær.</p>
+            </article>
+            <article class="card">
+              <h3>Havsalt Skrub</h3>
+              <p>Mineralrig kropsskrub med citrus og nordisk havsalt.</p>
+            </article>
+            <article class="card">
+              <h3>Aften Te</h3>
+              <p>Økologisk urtete til aftenritualet og dyb afslapning.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="om" class="section section--muted">
+        <div class="container about">
+          <h2>Om alvær</h2>
+          <p>
+            Vi er et dansk brand med rødder i nordisk enkelhed. Vores mission er at skabe
+            produkter, der gør det let at finde små pauser i en travl hverdag.
+          </p>
+        </div>
+      </section>
+
+      <section id="kontakt" class="section">
+        <div class="container contact">
+          <h2>Bliv skrevet op</h2>
+          <p>Få tidlig adgang til nye lanceringer og eksklusive tilbud.</p>
+          <form class="signup">
+            <label for="email" class="sr-only">E-mail</label>
+            <input id="email" type="email" placeholder="din@email.dk" required />
+            <button type="submit">Tilmeld</button>
+          </form>
+          <p class="fineprint" id="msg" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© 2026 alvær. Alle rettigheder forbeholdes.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
